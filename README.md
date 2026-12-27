@@ -1,0 +1,15 @@
+# Certifications
+
+Certificates earned by Michael Boakye Acheampong. Click a certificate to open the PDF.
+
+## Data Engineer
+
+DataCamp, 28 May 2026. Credential ID: DE0013651720553
+
+[![Data Engineer certificate from DataCamp](data-engineer.png)](data-engineer.pdf)
+
+## Associate Data Engineer
+
+DataCamp, 28 May 2026. Credential ID: DEA0019014332627
+
+[![Associate Data Engineer certificate from DataCamp](associate-data-engineer.png)](associate-data-engineer.pdf)
